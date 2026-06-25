@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(mkdir -p src/components/BookmarkCard)",
+      "Bash(node .claude/skills/react-component/scripts/validate.js BookmarkCard)",
+      "Bash(ssh-keyscan github.com)",
+      "Bash(mkdir -p ~/.ssh)",
+      "Bash(git push *)",
+      "Bash(ls ~/.ssh/id_*.pub 2>/dev/null || echo \"未找到 SSH 公钥\")",
+      "Read(//c/Users/yagao/.ssh/**)"
+    ],
+    "additionalDirectories": [
+      "f:\\IT\\code\\claudecode\\reactskill\\src\\components"
+    ]
+  }
+}
